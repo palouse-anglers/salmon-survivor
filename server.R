@@ -46,31 +46,19 @@ server <- function(input, output, session) {
   mod_intro_video_server("wallawalla_video", on_done = start_game)
   mod_intro_video_server("dam_video", on_done = function() {
     gs$dam_video_seen <- TRUE
-    ev <- gs$current_ev
-    if (!is.null(ev)) gs$n_alive <- ev$n_arrive - ev$n_killed
-    gs$phase          <- "playing"
-    gs$step_processed <- TRUE
+    gs$phase          <- "modal"
   })
   mod_intro_video_server("gasbubble_video", on_done = function() {
     gs$gasbubble_video_seen <- TRUE
-    ev <- gs$current_ev
-    if (!is.null(ev)) gs$n_alive <- ev$n_arrive - ev$n_killed
-    gs$phase          <- "playing"
-    gs$step_processed <- TRUE
+    gs$phase                <- "modal"
   })
   mod_intro_video_server("fishladder_video", on_done = function() {
     gs$fishladder_video_seen <- TRUE
-    ev <- gs$current_ev
-    if (!is.null(ev)) gs$n_alive <- ev$n_arrive - ev$n_killed
-    gs$phase          <- "playing"
-    gs$step_processed <- TRUE
+    gs$phase                 <- "modal"
   })
   mod_intro_video_server("cormorant_video", on_done = function() {
     gs$cormorant_video_seen <- TRUE
-    ev <- gs$current_ev
-    if (!is.null(ev)) gs$n_alive <- ev$n_arrive - ev$n_killed
-    gs$phase                <- "playing"
-    gs$step_processed       <- TRUE
+    gs$phase                <- "modal"
   })
   mod_intro_video_server("adult_video", on_done = function() {
     gs$adult_video_seen <- TRUE
@@ -80,10 +68,7 @@ server <- function(input, output, session) {
   })
   mod_intro_video_server("sealion_video", on_done = function() {
     gs$sealion_video_seen <- TRUE
-    ev <- gs$current_ev
-    if (!is.null(ev)) gs$n_alive <- ev$n_arrive - ev$n_killed
-    gs$phase          <- "playing"
-    gs$step_processed <- TRUE
+    gs$phase              <- "modal"
   })
 
   output$show_pregame           <- reactive({ gs$phase == "pregame" })

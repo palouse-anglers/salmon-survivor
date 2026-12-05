@@ -44,7 +44,21 @@ GASBUBBLE_VIDEO_URL  <- "https://www.youtube.com/embed/Hyg830gqLoU?si=nJ66a4Vxn2
 ui <- page_navbar(
   title        = tags$span("\U0001f41f Salmon Survivor"),
   window_title = "Salmon Survivor",
-  header       = shinyjs::useShinyjs(),
+  header       = tagList(
+    shinyjs::useShinyjs(),
+    tags$style(HTML("
+      .modal-content {
+        background-color: #0d1f3c !important;
+        color: #e8f4fd !important;
+      }
+      .modal-header, .modal-footer {
+        border-color: #2a4a6e !important;
+      }
+      .modal-title {
+        color: #e8f4fd !important;
+      }
+    "))
+  ),
   theme = bs_theme(
     bg           = "#0a1628",
     fg           = "#e8f4fd",

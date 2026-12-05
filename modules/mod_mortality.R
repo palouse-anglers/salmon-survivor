@@ -34,25 +34,26 @@ mod_mortality_server <- function(id, mortality_event, on_next) {
         easyClose = FALSE,
         footer    = uiOutput(ns("modal_footer")),
         size      = "m",
+        style     = "background-color:#0d1f3c; color:#e8f4fd;",
 
         div(style = "font-size:1.4em; font-weight:900; color:#e74c3c; margin-bottom:6px;",
             if (is_quiz) "\U0001f4dd Quiz Time"
             else paste0("\U0001f480 -", ev$n_killed, " fish")),
 
-        p(style = "color:#555; font-size:0.9em; line-height:1.5; margin-bottom:14px;",
+        p(style = "color:#e8f4fd; font-size:0.9em; line-height:1.5; margin-bottom:14px;",
           narrative),
 
         # ── Math breakdown ──────────────────────────────────────────────────
         div(
-          style = "background:#f8f8f8; border:1px solid #ddd; border-radius:6px;
+          style = "background:#1a2f4e; border:1px solid #2a4a6e; border-radius:6px;
                    padding:12px 14px; font-family:monospace; font-size:0.85em;
                    margin-bottom:14px;",
-          div(style = "color:#888; font-size:0.78em; text-transform:uppercase;
+          div(style = "color:#a0b4c8; font-size:0.78em; text-transform:uppercase;
                        letter-spacing:0.5px; margin-bottom:8px;",
               "Mortality Calculation"),
           div(style = "display:flex; justify-content:space-between; padding:3px 0;
-                       border-bottom:1px solid #eee;",
-            span(style = "color:#555;", "Fish arriving"),
+                       border-bottom:1px solid #2a4a6e;",
+            span(style = "color:#c8dae8;", "Fish arriving"),
             span(paste0(ev$n_arrive, " fish"))
           ),
           div(style = "display:flex; justify-content:space-between; padding:3px 0;
