@@ -359,4 +359,56 @@ server <- function(input, output, session) {
     )
   })
 
+  # ── Journey log table ─────────────────────────────────────────────────────
+  output$journey_log_table <- renderUI({
+    log <- gs$journey_log
+    if (is.null(log) || nrow(log) == 0) {
+      return(p(style = "color:#aad4e8; font-style:italic;",
+               "No stops completed yet. Start playing to see your journey log."))
+    }
+
+    # Build cumulative survivors column
+    log <- log |>
+      dplyr::mutate(
+        survivors = n_arrive - n_killed + fish_back,
+        row_class  = dplyr::case_when(
+          fish_back > 0 & n_killed == 0 ~ "bonus-row",
+          n_killed > 0                  ~ "loss-row",
+          TRUE                          ~ ""
+        )
+      )
+
+    rows <- purrr::pmap(log, function(label, n_arrive, n_killed, fish_back,
+                                       net_loss, survivors, row_class, ...) {
+      change_txt <- dplyr::case_when(
+        n_killed > 0 & fish_back > 0 ~ paste0("-", n_killed, " / +", fish_back),
+        n_killed > 0                  ~ paste0("-", n_killed),
+        fish_back > 0                 ~ paste0("+", fish_back),
+        TRUE                          ~ "\u2014"
+      )
+      tags$tr(class = row_class,
+        tags$td(label),
+        tags$td(style = "text-align:right;", n_arrive),
+        tags$td(style = "text-align:right; color: #e74c3c;",
+                if (n_killed > 0) paste0("-", n_killed) else "\u2014"),
+        tags$td(style = "text-align:right; color: #90ee90;",
+                if (fish_back > 0) paste0("+", fish_back) else "\u2014"),
+        tags$td(style = "text-align:right; font-weight:700;", survivors)
+      )
+    })
+
+    tags$table(id = "journey_log_table",
+      tags$thead(
+        tags$tr(
+          tags$th("Stop"),
+          tags$th(style = "text-align:right;", "Arrived"),
+          tags$th(style = "text-align:right;", "Lost"),
+          tags$th(style = "text-align:right;", "Bonus"),
+          tags$th(style = "text-align:right;", "Survivors")
+        )
+      ),
+      tags$tbody(rows)
+    )
+  })
+
 }

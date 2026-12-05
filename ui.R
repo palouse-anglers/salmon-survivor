@@ -267,5 +267,30 @@ ui <- page_navbar(
       h5("Credits"),
       p("Built with R Shiny. Death screen artwork by [Artist Name].")
     ))
+  ),
+
+  # ── JOURNEY LOG TAB ────────────────────────────────────────────────────────
+  nav_panel("\U0001f4cb Journey Log",
+    card(
+      style = "background-color:#0a1628; border:1px solid #1e3a5f;",
+      card_header(
+        style = "background-color:#071220; color:#4fc3f7; font-weight:700;",
+        "\U0001f4cb Your Journey So Far"
+      ),
+      card_body(
+        p(style = "color:#aad4e8; font-size:0.85em; margin-bottom:12px;",
+          "Every stop where fish were gained or lost. Updates as you play."),
+        tags$style(HTML("
+          #journey_log_table { width: 100%; border-collapse: collapse; font-size: 0.88em; }
+          #journey_log_table thead tr { background-color: #0d2040; color: #4fc3f7; }
+          #journey_log_table th { padding: 8px 10px; text-align: left; border-bottom: 2px solid #2a4a6e; }
+          #journey_log_table td { padding: 7px 10px; border-bottom: 1px solid #1a2f4e; color: #e8f4fd; }
+          #journey_log_table tr.loss-row td { color: #e8a0a0; }
+          #journey_log_table tr.bonus-row td { color: #90ee90; }
+          #journey_log_table tr:last-child td { border-bottom: none; }
+        ")),
+        uiOutput("journey_log_table")
+      )
+    )
   )
 )
