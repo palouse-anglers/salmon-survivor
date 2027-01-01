@@ -199,6 +199,7 @@ server <- function(input, output, session) {
       tibble::tibble(
         station   = ev$station %||% "",
         label     = ev$label   %||% "",
+        cause     = as.character(ev$cause %||% NA_character_),
         n_arrive  = ev$n_arrive %||% 0,
         n_killed  = ev$n_killed %||% 0,
         fish_back = fish_back,

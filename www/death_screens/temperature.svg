@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="360" fill="#0f2742"/>
+<rect x="140" y="40" width="36" height="270" rx="18" fill="#e8f4fd"/>
+<circle cx="158" cy="322" r="34" fill="#e8f4fd"/>
+<rect x="150" y="114" width="16" height="208" fill="#e53935"/>
+<rect x="150" y="114" width="16" height="8" rx="4" fill="#e53935"/>
+<circle cx="158" cy="322" r="26" fill="#e53935"/>
+<line x1="120" y1="290" x2="138" y2="290" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="296" text-anchor="end" font-size="18" fill="#e8f4fd">50&#176;</text>
+<line x1="120" y1="250" x2="138" y2="250" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="256" text-anchor="end" font-size="18" fill="#e8f4fd">55&#176;</text>
+<line x1="120" y1="210" x2="138" y2="210" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="216" text-anchor="end" font-size="18" fill="#e8f4fd">60&#176;</text>
+<line x1="120" y1="170" x2="138" y2="170" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="176" text-anchor="end" font-size="18" fill="#e8f4fd">65&#176;</text>
+<line x1="120" y1="130" x2="138" y2="130" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="136" text-anchor="end" font-size="18" fill="#e8f4fd">70&#176;</text>
+<line x1="120" y1="90" x2="138" y2="90" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="96" text-anchor="end" font-size="18" fill="#e8f4fd">75&#176;</text>
+<line x1="120" y1="50" x2="138" y2="50" stroke="#e8f4fd" stroke-width="3"/><text x="110" y="56" text-anchor="end" font-size="18" fill="#e8f4fd">80&#176;</text>
+<line x1="190" y1="146" x2="600" y2="146" stroke="#ffb300" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="200" y="122" font-size="32" font-weight="bold" fill="#ff8a65">Reservoir: 72&#176;F</text>
+<text x="200" y="180" font-size="24" font-weight="bold" fill="#ffb300">68&#176;F = lethal for salmon</text>
+<text x="200" y="212" font-size="20" fill="#e8f4fd">Warm water holds less oxygen</text>
+<text x="200" y="238" font-size="20" fill="#e8f4fd">and stresses migrating fish.</text>
+</svg>
+

@@ -38,7 +38,7 @@ DAM_VIDEO_URL        <- "https://www.pbs.org/video/nature-education-extreme-meas
 ADULT_VIDEO_URL      <- "https://www.youtube.com/embed/DhdPjh69jdM?si=DPgrUAOepHIFUSAL"
 SEALION_VIDEO_URL    <- "https://www.youtube.com/embed/THS7y0MUxJs?si=rzcudTTwtS12b--c"
 WALLAWALLA_VIDEO_URL <- "https://www.youtube.com/embed/Oc4tmKEmvVE?si=tVxUROiF6ucHTPa9"
-FISHLADDER_VIDEO_URL <- "https://www.youtube.com/embed/gbASPedQKHU?si=7O2vruM4_t2U-dWs"
+FISHLADDER_VIDEO_URL <- "https://www.dvidshub.net/video/embed/789083"
 GASBUBBLE_VIDEO_URL  <- "https://www.youtube.com/embed/Hyg830gqLoU?si=nJ66a4Vxn2rVhnu-&start=212&end=355"
 
 ui <- page_navbar(
@@ -56,6 +56,19 @@ ui <- page_navbar(
       }
       .modal-title {
         color: #e8f4fd !important;
+      }
+      /* Dark theme flips Bootstrap's light/secondary to dark colors,
+         making these outline buttons unreadable until hover */
+      .btn-outline-light,
+      .btn-outline-secondary {
+        --bs-btn-color: #e8f4fd;
+        --bs-btn-border-color: #e8f4fd;
+        --bs-btn-hover-color: #0a1628;
+        --bs-btn-hover-bg: #e8f4fd;
+        --bs-btn-hover-border-color: #e8f4fd;
+        --bs-btn-active-color: #0a1628;
+        --bs-btn-active-bg: #e8f4fd;
+        --bs-btn-active-border-color: #e8f4fd;
       }
     "))
   ),

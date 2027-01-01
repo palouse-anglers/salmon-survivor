@@ -57,12 +57,12 @@ DEATH_IMAGES <- list(
   pikeminnow      = "death_screens/pikeminnow.jpg",
   predator_bass   = "death_screens/bass.jpg",
   walleye         = "death_screens/walleye.jpg",
-  sealion         = "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/California_sea_lion_-_Flickr_-_GregTheBusker.jpg/640px-California_sea_lion_-_Flickr_-_GregTheBusker.jpg",
-  ocean_harvest   = "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Gili_Air_-_Fishing_nets.jpg/640px-Gili_Air_-_Fishing_nets.jpg",
-  ocean_orca      = "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/640px-Killerwhales_jumping.jpg",
-  temperature     = "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Drought_fish_kill.jpg/640px-Drought_fish_kill.jpg",
-  tire_chemical   = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Tire_track_in_mud.jpg/640px-Tire_track_in_mud.jpg",
-  ag_runoff       = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Algal_bloom_lake_erie_2011.jpg/640px-Algal_bloom_lake_erie_2011.jpg",
+  sealion         = "death_screens/sealion.jpg",
+  ocean_harvest   = "death_screens/harvest.jpg",
+  ocean_orca      = "death_screens/orca.jpg",
+  temperature     = "death_screens/temperature.svg",
+  tire_chemical   = "death_screens/tire_chemical.svg",
+  ag_runoff       = "death_screens/ag_runoff.jpg",
   win_spawning    = "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Chinook_Salmon_Adult_Male.jpg/640px-Chinook_Salmon_Adult_Male.jpg",
   placeholder     = "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gatto_europeo4.jpg/320px-Gatto_europeo4.jpg"
 )

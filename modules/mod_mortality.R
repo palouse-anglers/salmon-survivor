@@ -72,8 +72,8 @@ mod_mortality_server <- function(id, mortality_event, on_next) {
         # ── Quiz section (only for quiz events) ────────────────────────────
         uiOutput(ns("quiz_section")),
 
-        # ── Image ───────────────────────────────────────────────────────────
-        tags$img(src   = img_src,
+        # ── Image (skipped for quiz events — no image exists for them) ─────
+        if (!is_quiz) tags$img(src   = img_src,
                  style = "width:100%; display:block; border-radius:6px; margin-top:14px;")
       ))
     })
